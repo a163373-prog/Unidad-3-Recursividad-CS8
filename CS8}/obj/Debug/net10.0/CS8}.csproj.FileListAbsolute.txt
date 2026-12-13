@@ -1,0 +1,14 @@
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.AssemblyInfoInputs.cache
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.AssemblyInfo.cs
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.csproj.CoreCompileInputs.cache
+C:\Users\yojah\Downloads\CSshark\CS8}\bin\Debug\net10.0\CS8}.exe
+C:\Users\yojah\Downloads\CSshark\CS8}\bin\Debug\net10.0\CS8}.deps.json
+C:\Users\yojah\Downloads\CSshark\CS8}\bin\Debug\net10.0\CS8}.runtimeconfig.json
+C:\Users\yojah\Downloads\CSshark\CS8}\bin\Debug\net10.0\CS8}.dll
+C:\Users\yojah\Downloads\CSshark\CS8}\bin\Debug\net10.0\CS8}.pdb
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.dll
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\refint\CS8}.dll
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.pdb
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\CS8}.genruntimeconfig.cache
+C:\Users\yojah\Downloads\CSshark\CS8}\obj\Debug\net10.0\ref\CS8}.dll
